@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<canvas id="weatherChart" width="400" height="200"></canvas>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Risk App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌦️ Weather Risk App</h1>
+
+  <div class="container">
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button id="getWeather">Get Weather</button>
+
+    <div id="weatherResult"></div>
+  </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Risk App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+    <h1>🌦️ Weather Risk Analyzer</h1>
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button onclick="getWeather()">Check</button>
+    </div>
+
+    <div class="weather-info" id="weatherInfo">
+      <h2 id="cityName"></h2>
+      <p id="description"></p>
+      <h3 id="temperature"></h3>
+      <div id="riskLevel" class="risk"></div>
+    </div>
+
+    <canvas id="weatherChart"></canvas>
+
+    <footer>⚡ Built with ❤️ by  electronic arts 
+  </div>
+
+  <!-- ✅ This is where you load your JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+
